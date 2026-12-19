@@ -1,0 +1,24 @@
+# Second reading of the modulus and wall arguments
+
+19 December 2026 UTC. I checked both arguments against the disk and vessel proofs and the direct comparison with [Zhang and Cui](https://github.com/DelicateNorman/euler-interior-jets/blob/a5601c2cb0e14d2f988a5be512ec4aac9e66a361/critical/result.md). Their lower theorem specifies a finite or countable set of interior labels of the disk. Here the lower constant is common, one datum covers the closure, and the order at which a given label passes a test may depend on that label.
+
+## Modulus
+
+1. The non-Dini hypothesis rules out a sequence with bounded $\omega(r)/r$ at zero by subadditivity and gives a divergent sampled sum on the coarser mesh. A jump at zero does not invalidate the supremum construction. The earlier recursion is strictly increasing in the next tail, so a record cannot have a smaller tail at a previous candidate endpoint. On a decreasing block all prefixes through at least $\lceil m/2\rceil$ carry an asymptotic fraction at least one half. This suffices for (12), even for long nearly flat blocks.
+2. In §4 the elliptic estimate propagates the top spatial norm. Angular integration costs a finite number of spatial derivatives but has uniform constants in the small gap. Near either zero of the leading real projection, the quadratic remainder after replacing the imaginary part by its linear model pays for the two denominators bounded below by $|z|$. The straight-line primitive across the full symmetric segment is uniformly bounded even when the absolute integral need not be. Successive variations only need finite orders.
+3. In §5.4 integrate one diagonal propagator at a time before bounding the coupled fields by their maximum. A bound on integrals of the separate coefficients alone would not bound the integral of their maximum. The spare gap follows from
+$$
+       K_0 b_m+\nu\sum_{k=i}^{m-1}b_k\ge \min(K_0,\nu K)b_i .
+$$
+The loss in comparing stopping levels is dominated by the gained strain increment after fixing $\nu$ small. The argument does not require a lower bound on adjacent radius ratios.
+4. With (17) a source variation at the nearest larger layer costs $O(R_j^4/R_{i-1}^3)$. Multiplication by the group's absolute mass $O(R_i^2)$ pays the required $R_j^4/R_{i-1}$. Internal pairs cancel after summing the full group. In (19) the radius ratio costs at most $m^8 e^{4L(m-j)}$, absorbed by $k^{-680}e^{-c_2A(m-j)}$. The first half-prefix needs $c_2 A/2>4L$, as guaranteed.
+5. The two injections in (26) have opposite signs and size $R^3$. The fourth power comes from the difference of two kernel derivatives. The displacement already carries the receiving packet's mass, so feeding the second active coefficient back into it would contribute at higher degree. At the stopping point the coefficient of the mixed derivative vanishes in the limit and the pure second derivative has nonzero coefficient. The angular remainder estimate in (32) integrates to $O(\log(C/w)/n)$. The linear pole is outside the disk. It need not be a genuine zero of the nonlinear denominator. Changing radius costs a bounded factor at both orders by $nw\to A$. The conjugate amplitudes can cancel at one order. The determinant bound prevents cancellation at both. The leading size $m^{-608}$ dominates the three quoted remainders.
+6. At most two summands contribute to each modulus test, including at points in distinct supports. The fixed-order $L^1$ approximation argument controls the union of all future supports. The initial closed neighborhoods keep the limiting support inside the prescribed ball.
+
+## Boundary
+
+A real-preserving Sobolev extension, complexified, suffices for the old chart. The divergence equation has one global compatibility condition and the periods are enforced separately. The trace order for the normal data is consistent with $H^6$, while the period integrals need one fewer trace derivative. On the real trajectory germ, the boundary condition at the displaced label gives zero signed-distance derivative for the old-source contribution. This proves wall preservation with the smooth contributions by Gronwall before the physical divergence theorem sets the scalar to zero. The extension in the empty ball need not preserve volume.
+
+The cone assertion uses a preliminary strictly positive margin. Single-sign support follows from the smooth plateau and disjoint perturbations. This is a separate version from zero mass and first moment. The countable-time Baire argument with rational times excludes analytic intervals. It does not assert divergence of the Taylor series at every real time for a single datum.
+
+I found no remaining gap in these steps. This is a local mathematical reading. Neither the estimates on complex motions nor the Euler evolution are formalized in the scalar Lean files.

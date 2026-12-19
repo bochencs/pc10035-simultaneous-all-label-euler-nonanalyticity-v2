@@ -1,0 +1,8 @@
+2026-12-19T13:47:29.681805+00:00
+exact endpoint blocks 7920 records 2364 gap and radius checks 6553 largest adjacent drop in these finite blocks 32.9921875
+tilted cancellation test 64 tangent error 0.0010066160246684586 minimum pair maximum 0.7406361187628626
+tilted cancellation test 128 tangent error 0.0004968204355314843 minimum pair maximum 0.7373197169753576
+tilted cancellation test 256 tangent error 0.00024678530171335565 minimum pair maximum 0.7356591603873951
+tilted cancellation test 512 tangent error 0.00012298603787035955 minimum pair maximum 0.7348282838695566
+tilted cancellation test 1024 tangent error 6.139131741581514e-05 minimum pair maximum 0.7344126948854725
+2026-12-19T13:47:30.323068+00:00
